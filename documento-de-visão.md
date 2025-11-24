@@ -72,4 +72,4 @@ As restrições de segurança exigem que o sistema proteja todas as informaçõe
 
 ## 7.3  Restrições de Metodologia (Processos e Ferramentas)
 
-O desenvolvimento deve seguir um processo organizado e padronizado, utilizando ferramentas e práticas que garantam clareza e controle do projeto. A equipe deve adotar uma metodologia simples como etapas básicas de análise, desenvolvimento, testes e entrega — garantindo que todas as funcionalidades sejam validadas antes de entrar em uso.
+O desenvolvimento deve seguir um processo organizado e padronizado, utilizando ferramentas e práticas que garantam clareza e controle do projeto. A equipe deve adotar uma metodologia simples como etapas básicas de análise, desenvolvimento, testes e entrega garantindo que todas as funcionalidades sejam validadas antes de entrar em uso.
