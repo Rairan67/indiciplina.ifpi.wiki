@@ -22,24 +22,26 @@ Desenvolver um sistema digital para registrar, gerenciar e comunicar medidas dis
 | Falta de registro digital seguro | Documentos físicos podem ser perdidos com mais facilidade diferente de documentos que estão guardados de forma digital. |
 
 # 3. Descrição da Parte Interessada e do usuário
-## Parte Interessada
-| **Parte Interessada** | **Oque Espera do Sistema** |
-| --- | --- |
-| Pedagogia| Que o sistema agilize registros, envie notificações automáticas, gere documentos oficiais e facilite o acompanhamento de alunos reincidentes. |
-|Professores | Que o processo para registrar ocorrências seja simples, rápido e que a pedagogia receba e trate as informações sem atrasos.  |
-| Pais / Responsáveis  | Que a escola se comunique de forma clara, imediata e transparente sobre qualquer medida disciplinar aplicada ao aluno. |
 
+## 3.1 Resumo das Partes Interessadas
 
-## Usuários
-| **Usuários** | **Oque Espera do Sistema** |
-| --- | --- |
-| Coordenador | Registrar advertências e suspensões de forma rápida; enviar notificações automaticamente; verificar se os pais leram; acessar histórico disciplinar completo. |
-| Aluno | transparência sobre suas advertências, clareza nas orientações e comunicações recebidas. |
-| Responsáveis / Pais| Receber avisos imediatamente, ter acesso às informações disciplinar do aluno e acessar os documentos. |
-| Professor | Um meio simples para relatar incidentes e acompanhamento claro das medidas tomadas pela coordenação. |
+Nome                 | Descrição                                         | Função
+---------------------|---------------------------------------------------|-------------------------------------------------------------
+Pedagogia            | Setor responsável pelo acompanhamento pedagógico | Agilizar registros, enviar notificações automáticas, gerar documentos oficiais e facilitar o acompanhamento de alunos reincidentes.
+Professores          | Docentes que registram ocorrências               | Registrar ocorrências de forma simples e rápida, garantindo que a pedagogia receba e trate as informações sem atrasos.
+Pais / Responsáveis  | Responsáveis legais dos alunos                   | Receber comunicação clara, imediata e transparente sobre qualquer medida disciplinar aplicada ao aluno.
 
-# 4. Visão Geral do Problema
-O processo disciplinar atual pode ser lento por depender de avisos físicos e da cooperação do aluno, que podem danificar o aviso ou não entregar a os responsáveis. além disso Não há confirmação de recebimento pelos responsáveis, nem uma forma deles acessarem o sistema diretamente, nem um registro centralizado das medidas aplicadas. Além disso, falta um escalonamento claro das medidas disciplinares e não existe um aviso automático de suspensão quando o aluno recebe a segunda advertência, o que causa atrasos significativos no processo.
+## 3.2 Resumo dos Usuários
+
+Nome                 | Descrição
+---------------------|------------------------------------------------------------------------------------------------------------------------------------
+Coordenador          | Registrar advertências e suspensões de forma rápida, enviar notificações automaticamente, verificar se os pais leram e acessar o histórico disciplinar completo.
+Aluno                | Ter transparência sobre suas advertências, além de clareza nas orientações e comunicações recebidas.
+Responsáveis / Pais  | Receber avisos imediatamente, ter acesso às informações disciplinares do aluno e acessar os documentos.
+Professor            | Utilizar um meio simples para relatar incidentes e acompanhar de forma clara as medidas tomadas pela coordenação.
+
+# 4. Visão Geral do Produto
+O produto é um alternativa digital desenvolvido para automatizar o processo disciplinar escolar, substituindo os avisos físicos e tornando a comunicação com os responsáveis de forma imediata e confiável. Ele centraliza o registro de advertências e suspensões, realiza o escalonamento automático das medidas e envia notificações instantâneas. Com isso, oferece mais agilidade, transparência e controle para a escola, responsáveis e alunos.
 
 ## 4.1 Perspectiva do produto
 O sistema será uma plataforma digital ou uma extensão do Suap que centraliza e automatiza todo o processo de comunicação e registro disciplinar. Ele substituirá o fluxo manual baseado no processo físico, oferecendo uma solução moderna que garante agilidade e transparência entre escola, Pedagogia, coordenação, alunos e responsáveis.
@@ -54,20 +56,20 @@ O sistema contará com recursos para registrar digitalmente advertências e susp
 
 • Histórico disciplinar centralizado: Exibe todo o histórico do aluno para coordenação, responsáveis e direção.
 
-# 6. Restrições
+# 6. Casos de Uso
 
-## 6.1 Restrições do design
+## 6.1 Diagrama de Casos de Uso
 
-## 6.2 Restrições de Segurança
+## 6.2 Fluxo de Casos de Uso
 
-## 6.3 restrições de metodologia (Processos e ferramentas)
+# 7 Restrições
 
-# 7 recursos
+## 7.1 Restrições de Design
+O sistema deve ser simples, claro e fácil de usar, com telas organizadas e padrão visual consistente. A interface precisa funcionar bem em diferentes dispositivos e manter boa legibilidade, garantindo que qualquer usuário consiga navegar sem dificuldades. Além disso, o design deve evitar complexidade desnecessária e seguir um estilo uniforme em todas as partes do sistema.
 
-| Recursos | Problema |
-| --- | --- |
-| **Oque afeta** | Descrever oque afeta, quem afeta |
-| **O impacto do Problema é** | que "prejuizo" causa |
-| **Uma solução seria** | Descreva a sua solução |
+## 7.2 Restrições de Segurança
+As restrições de segurança exigem que o sistema proteja todas as informações dos alunos, responsáveis e funcionários, garantindo que somente usuários autorizados possam acessar dados sensíveis. Todos os dados precisam ser transmitidos e armazenados de forma protegida. Além disso, o sistema não deve permitir que usuários modifiquem ou visualizem informações que não correspondam ao seu nível de acesso.
 
+## 7.3  Restrições de Metodologia (Processos e Ferramentas)
 
+O desenvolvimento deve seguir um processo organizado e padronizado, utilizando ferramentas e práticas que garantam clareza e controle do projeto. A equipe deve adotar uma metodologia simples como etapas básicas de análise, desenvolvimento, testes e entrega — garantindo que todas as funcionalidades sejam validadas antes de entrar em uso.
