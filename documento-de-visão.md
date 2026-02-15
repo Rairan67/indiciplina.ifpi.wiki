@@ -59,79 +59,86 @@ O sistema contará com recursos para registrar digitalmente advertências e susp
 # 6. Casos de Uso
 
 ## 6.1 Diagrama de Casos de Uso
-<img width="1061" height="592" alt="casos de uso" src="https://github.com/user-attachments/assets/f8c1f1db-f5dd-4416-a466-4f0ebf665e03" />
+<img width="1061" height="592"  alt="casosdeuso" src="https://github.com/user-attachments/assets/55d88d55-cb08-4f0d-93cf-fd5c7f079994" />
 
 
 ## 6.2 Fluxo de Casos de Uso
 
-## 1. Caso de Uso: Relatar Incidente (Professor)
+## 1. Caso de Uso: Relatar Infração (Autoridade – Professor)
 
-O professor acessa o sistema.
+A Autoridade (Professor) acessa o sistema.
 
-Seleciona a opção Relatar Incidente.
+Seleciona a opção Relatar Infração.
 
-Informa os dados do incidente (aluno, descrição, data).
+Informa os dados da infração (aluno, descrição, data, tipo).
 
-O sistema registra o relato.
+O sistema registra a infração.
 
-## 2. Caso de Uso: Registrar Indisciplina (Coordenador)
+O sistema confirma o registro.
 
-O coordenador acessa o sistema.
+## 2. Caso de Uso: Registrar Infração (Autoridade – Coordenador)
 
-Seleciona Registrar Indisciplina.
+A Autoridade (Coordenador) acessa o sistema.
 
-Informa os dados do acontecimento.
+Seleciona Registrar Infração.
 
-O sistema salva a ocorrência.
+Informa os dados do ocorrido.
 
-## 3. Caso de Uso: Registrar Advertência (Coordenador/Direção)
+O sistema salva a ocorrência disciplinar.
 
-O usuário autorizado (Coordenador ou Direção) seleciona Registrar Advertência.
+O sistema confirma o registro.
 
-O sistema solicita dados do aluno e motivo.
+## 3.Caso de Uso: Registrar Advertência (Autoridade – Coordenador/Direção)
 
-O usuário confirma a advertência.
+A Autoridade (Coordenador ou Direção) seleciona Aplicar Penalidade – Advertência.
 
-inclusão: Registrar no Histórico é acionado.
+O sistema solicita os dados da infração vinculada ao aluno.
 
-inclusão: Enviar Notificação é acionado.
+A Autoridade confirma a aplicação da advertência.
 
-O sistema confirma a conclusão.
+Inclusão: Registrar no Histórico é acionado.
+Inclusão: Enviar Notificação é acionado.
 
-Extensão: Suspensão Automática
+O sistema verifica se o limite de advertências foi atingido.
 
-### 3.1 Se o aluno atingiu o número limite de advertências:
+### 3.1 Extensão: Suspensão Automática
 
-extensão: Suspensão Automática é acionado.
+Se o número limite de advertências for alcançado,
 
-## 4. Caso de Uso: Registrar Suspensão (Direção)
+a extensão Suspensão Automática é acionada automaticamente.
 
-A direção seleciona Registrar Suspensão.
+## 4. Caso de Uso: Registrar Suspensão (Autoridade – Direção)
 
-Informa os detalhes do aluno e motivo.
+A Autoridade (Direção) seleciona Aplicar Penalidade – Suspensão.
+
+Informa os detalhes do aluno e o motivo.
 
 O sistema registra a suspensão.
 
-inclusão: Registrar no Histórico é acionado.
+Inclusão: Registrar no Histórico é acionado.
+Inclusão: Enviar Notificação é acionado.
 
-inclusão: Enviar Notificação é acionado.
+O sistema confirma a conclusão.
 
-## 5. Caso de Uso: Suspensão Automática
+## 5. Caso de Uso: Suspensão Automática (Extensão)
 
+O sistema detecta que o número de advertências atingiu o limite definido.
 
-O sistema detecta que o número de advertências alcançou o limite.
+O sistema gera automaticamente uma suspensão vinculada ao aluno.
 
-O sistema gera uma suspensão automática.
+Inclusão: Registrar no Histórico é acionado.
 
-inclusão: Registrar no Histórico é acionado.
+Inclusão: Enviar Notificação é acionado.
 
-inclusão: Enviar Notificação é acionado.
+O sistema confirma a aplicação da suspensão automática.
 
 ## 6. Caso de Uso: Registrar no Histórico (Incluído)
 
-O caso principal chama Registrar no Histórico.
+O caso principal aciona Registrar no Histórico.
 
-O sistema armazena o evento disciplinar.
+O sistema armazena o evento disciplinar no histórico do aluno.
+
+O sistema confirma o registro.
 
 
 ## 7. Caso de Uso: Enviar Notificação (Incluído)
@@ -140,26 +147,25 @@ O caso principal solicita o envio da notificação.
 
 O sistema prepara o conteúdo da mensagem.
 
-O sistema envia a notificação para o ator externo API WhatsApp.
+O sistema envia a notificação para o Serviço de Notificação Externo.
 
-O ator externo confirma o recebimento.
+O serviço externo confirma o recebimento.
 
-## 8. Caso de Uso: Visualizar Histórico (Direção)
+## 8.Caso de Uso: Visualizar Histórico (Autoridade – Direção)
 
-A direção acessa o sistema.
+A Autoridade (Direção) acessa o sistema.
 
 Seleciona Visualizar Histórico.
 
 O sistema exibe o histórico disciplinar do aluno.
 
-## 9. Caso de Uso: Visualizar Indisciplinas (Aluno)
+## 9. Caso de Uso: Visualizar Penalidades (Aluno)
 
 O aluno acessa o sistema.
 
-Seleciona Visualizar Indisciplinas.
+Seleciona Visualizar Penalidades.
 
-O sistema apresenta suas advertências e suspensões.
-
+O sistema apresenta suas advertências e suspensões registradas.
 
 # 7 Restrições
 
