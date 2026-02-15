@@ -28,8 +28,43 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 
 |Classe|Atributo|Tipo|Descrição|Regras/Restrições|
 |------|--------|----|---------|-----------------|
-|Pessoa|nome|String(100)|Nome completo da pessoa.|Obrigatório|
-||email|String(100)|Email para login e notificações.|Obrigatório,Único|
-||||||
-|Aluno|matricula|String(50)|Matrícula única do aluno.|Chave primária|
-||||||
+|Usuario|nome|String|Nome completo do usuário.|Obrigatório|
+||id|String|Identificador do usuário.|Chave primária|
+||telefone|String [0..*]|Telefone(s) do usuário.|Opcional, múltiplos Telefones|
+||email|String|Email do usuário.|Obrigatório|
+||tipo|String|Tipo de usuário no sistema.|Obrigatório|
+|Responsavel|nome_dependente|String|Nome do dependente.|Obrigatório|
+||relacao|String|Relação com o aluno.|Obrigatório|
+|Aluno|matricula|String|Matrícula única do aluno.|Obrigatório, Único|
+|Servidor|siape|String|Registro funcional do servidor.|Obrigatório, Único|
+|Autoridade|codigo|Int|Código identificador da autoridade.|Obrigatório, Único|
+|Cargo|nomeCargo|String|Nome do cargo.|Obrigatório|
+||permissoes_cargo|String [1..*]|Permissões associadas ao cargo.|Obrigatório, mínimo uma|
+|Curso|nome_curso|String|Nome do curso.|Obrigatório|
+||coordenador|String|Nome do coordenador do curso.|Obrigatório|
+|Infracao|id|Int|Identificador único da infração.|Chave primária|
+||descricao|String|Descrição detalhada da ocorrência.|Obrigatório|
+||data_infracao|Date|Data da infração.|Obrigatório|
+||hora_infracao|Time|Horário da infração.|Obrigatório|
+||status|String|Situação atual da infração.|Obrigatório|
+|TipoInfracao|id|Int|Identificador do tipo.|Chave primária|
+||nome|String|Nome do tipo de infração.|Obrigatório|
+||suspensaoAutomatica|Boolean|Indica se gera suspensão automática.|Obrigatório|
+||status|String|Status do tipo de infração.|Obrigatório|
+|Evidencia|id|Int|Identificador da evidência.|Chave primária|
+||descricao|String|Descrição da evidência.|Obrigatório|
+||tipo|String|Tipo da evidência.|Obrigatório|
+||dataEvidencia|DateTime|Data e hora do registro.|Obrigatório|
+||arquivo|String|Caminho ou nome do arquivo.|Obrigatório|
+|Penalidade|id|Int|Identificador da penalidade.|Chave primária|
+||descricao|String|Descrição da penalidade.|Obrigatório|
+||tipo|String|Tipo da penalidade.|Obrigatório|
+||prazo|Date|Prazo de cumprimento.|Opcional|
+|Notificacao|id|String|Identificador da notificação.|Chave primária|
+||mensagem|String|Conteúdo da notificação.|Obrigatório|
+||data|Date|Data de envio.|Obrigatório|
+||status|String|Situação da notificação.|Obrigatório|
+|Assinatura|id|String|Identificador da assinatura.|Chave primária|
+||hash|String|Código hash da assinatura digital.|Obrigatório|
+||dataHoraAssinatura|DateTime|Data e hora da assinatura.|Obrigatório|
+||status|StatusAssinatura|Situação da assinatura.|Obrigatório|
